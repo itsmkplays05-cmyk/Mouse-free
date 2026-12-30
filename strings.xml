@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc">चुनी हुई कीबोर्ड key (default F8) से माउस को गेम से छुड़ाता है। कोई key या डेटा सेव या बाहर नहीं भेजा जाता।</string>
+</resources>
